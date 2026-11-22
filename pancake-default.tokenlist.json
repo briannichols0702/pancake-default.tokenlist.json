@@ -203,6 +203,14 @@
       "symbol": "MONEY",
       "decimals": 18,
       "logoURI": "https://bescswap.com/images/tokens/0xf794E0B0c0a91099ccAcac296193e04Fb860442a.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "0x0000000000000000000000000000000000000001",
+      "name": "hs invalid",
+      "symbol": "HSI",
+      "decimals": 18,
+      "logoURI": "https://bescswap.com/logo.png"
     }
   ]
 }
