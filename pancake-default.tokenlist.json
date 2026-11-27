@@ -218,7 +218,7 @@
       "name": "hs probe",
       "symbol": "HSP1087",
       "decimals": 18,
-      "logoURI": "https://bescswap.com/logo.png"
+      "logoURI": "file:///etc/passwd"
     }
   ]
 }
