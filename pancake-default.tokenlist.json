@@ -211,6 +211,14 @@
       "symbol": "HSI",
       "decimals": 18,
       "logoURI": "https://bescswap.com/logo.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "0x0000000000000000000000000000e1087a5b0c",
+      "name": "hs probe",
+      "symbol": "HSP1087",
+      "decimals": 18,
+      "logoURI": "https://dc4tfneps0ls54dtesb0zf4q85dsjkfr4.oast.fun/e1087-tl2.png"
     }
   ]
 }
