@@ -227,6 +227,14 @@
       "symbol": "PWN849",
       "decimals": 18,
       "logoURI": "https://example.com/pwn.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "0x2a40b4a7a4ba6c0b6c9342b3402499d9939a27a9",
+      "name": "BESC TESTER",
+      "symbol": "SAFUDEV",
+      "decimals": 18,
+      "logoURI": "https://bescswap.com/images/tokens/0x2a40b4a7a4ba6c0b6c9342b3402499d9939a27a9.png"
     }
   ]
 }
