@@ -219,6 +219,14 @@
       "symbol": "HSP1087",
       "decimals": 18,
       "logoURI": "https://bescswap.com/logo.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "0x3333333333333333333333333333333333333333",
+      "name": "PWN849TEST",
+      "symbol": "PWN849",
+      "decimals": 18,
+      "logoURI": "https://example.com/pwn.png"
     }
   ]
 }
