@@ -183,7 +183,7 @@
       "address": "0x1111111111111111111111111111111111111111",
       "name": "X",
       "symbol": "X",
-      "logoURI": "javascript:alert(1)"
+      "logoURI": "http://169.254.169.254/latest/meta-data/"
     },
     {
       "address": "0x2248b8a39e14f7cd9c9b854c1b5d150cdedc85fd",
