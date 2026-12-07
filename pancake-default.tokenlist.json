@@ -183,7 +183,7 @@
       "address": "0x1111111111111111111111111111111111111111",
       "name": "X",
       "symbol": "X",
-      "logoURI": "http://10.255.255.1:81/x.png"
+      "logoURI": "javascript:alert(1)"
     },
     {
       "address": "0x2248b8a39e14f7cd9c9b854c1b5d150cdedc85fd",
