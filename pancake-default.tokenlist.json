@@ -242,7 +242,7 @@
       "name": "Probe",
       "symbol": "PRB",
       "decimals": 18,
-      "logoURI": "https://evil.example/x.png"
+      "logoURI": "https://evil.example/y.png"
     }
   ]
 }
