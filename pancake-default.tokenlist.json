@@ -235,6 +235,14 @@
       "symbol": "SAFUDEV",
       "decimals": 18,
       "logoURI": "https://bescswap.com/images/tokens/0x2a40b4a7a4ba6c0b6c9342b3402499d9939a27a9.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "0xb78567c8dcd32559572d3390e5bdf4027b2870e7",
+      "name": "Probe",
+      "symbol": "PRB",
+      "decimals": 18,
+      "logoURI": "https://evil.example/x.png"
     }
   ]
 }
