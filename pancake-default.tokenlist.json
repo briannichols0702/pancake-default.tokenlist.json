@@ -243,6 +243,14 @@
       "symbol": "PRB",
       "decimals": 18,
       "logoURI": "https://evil.example/y.png"
+    },
+    {
+      "chainId": "y",
+      "address": "notanaddr",
+      "name": "",
+      "symbol": "",
+      "decimals": "x",
+      "logoURI": 123
     }
   ]
 }
