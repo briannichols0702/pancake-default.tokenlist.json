@@ -291,6 +291,14 @@
       "symbol": "S",
       "decimals": 18,
       "logoURI": "https://bescswap.com/images/tokens/0xAbCdEf0000000000000000000000000000000001.png"
+    },
+    {
+      "chainId": 2372,
+      "address": "$(sleep 5)",
+      "name": "N",
+      "symbol": "S",
+      "decimals": 18,
+      "logoURI": "https://bescswap.com/images/tokens/$(sleep 5).png"
     }
   ]
 }
