@@ -258,7 +258,7 @@
       "name": "Test8214",
       "symbol": "T8214",
       "decimals": 18,
-      "logoURI": "https://example.com/a.png"
+      "logoURI": "http://127.0.0.1:3000/health"
     }
   ]
 }
