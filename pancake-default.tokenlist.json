@@ -258,7 +258,7 @@
       "name": "Test8214",
       "symbol": "T8214",
       "decimals": 18,
-      "logoURI": "http://127.0.0.1:3000/health"
+      "logoURI": "http://127.0.0.1:8080/"
     }
   ]
 }
