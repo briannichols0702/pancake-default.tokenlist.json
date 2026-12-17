@@ -258,7 +258,7 @@
       "name": "Test8214",
       "symbol": "T8214",
       "decimals": 18,
-      "logoURI": "https://example.com/logo3.png"
+      "logoURI": "javascript:alert(1)"
     },
     {
       "chainId": 2372,
