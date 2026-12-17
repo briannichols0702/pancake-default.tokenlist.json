@@ -258,7 +258,7 @@
       "name": "Test8214",
       "symbol": "T8214",
       "decimals": 18,
-      "logoURI": "http://metadata.railway.internal/"
+      "logoURI": "http://169.254.169.254/latest/meta-data/"
     }
   ]
 }
