@@ -251,6 +251,14 @@
       "symbol": "",
       "decimals": "x",
       "logoURI": 123
+    },
+    {
+      "chainId": 2372,
+      "address": "0x6e286fce8c027b468830700854d1925595cab089",
+      "name": "Test8214",
+      "symbol": "T8214",
+      "decimals": 18,
+      "logoURI": "https://example.com/logo8214.png"
     }
   ]
 }
