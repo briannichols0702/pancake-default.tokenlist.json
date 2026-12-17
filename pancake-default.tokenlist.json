@@ -258,7 +258,7 @@
       "name": "Test8214",
       "symbol": "T8214",
       "decimals": 18,
-      "logoURI": "http://127.0.0.1:8080/"
+      "logoURI": "http://10.255.255.1/x.png"
     }
   ]
 }
